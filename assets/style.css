@@ -1,5 +1,5 @@
 :root{
-  --ink:#1f2328; --sub:#57606a; --line:#e3e6ea; --accent:#0969da; --bg-soft:#f6f8fa;
+  --ink:#0b2559; --sub:#44618c; --line:#d6e4f7; --accent:#1d64e8; --accent-dark:#1646ac; --bg-soft:#eef5ff;
 }
 *{box-sizing:border-box;}
 body{
@@ -12,7 +12,7 @@ a:hover{text-decoration:underline;}
 
 .site-header{
   display:flex; justify-content:space-between; align-items:baseline;
-  border-bottom:3px solid var(--ink); padding-bottom:12px; margin-bottom:28px;
+  border-bottom:3px solid var(--accent); padding-bottom:12px; margin-bottom:28px;
 }
 .site-header .brand{font-size:20px; font-weight:700;}
 .site-header .tagline{font-size:13px; color:var(--sub);}
@@ -53,5 +53,5 @@ blockquote{
 }
 .summary-list li{margin-bottom:8px;}
 hr{border:none; border-top:1px solid var(--line); margin:36px 0;}
-.note{font-size:13px; color:#8b949e;}
+.note{font-size:13px; color:#7a93bf;}
 .back-link{display:inline-block; margin-bottom:20px; font-size:14px;}
