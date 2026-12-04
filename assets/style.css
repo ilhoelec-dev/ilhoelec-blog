@@ -1,0 +1,57 @@
+:root{
+  --ink:#1f2328; --sub:#57606a; --line:#e3e6ea; --accent:#0969da; --bg-soft:#f6f8fa;
+}
+*{box-sizing:border-box;}
+body{
+  font-family:-apple-system,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
+  color:var(--ink); line-height:1.65; max-width:880px; margin:0 auto; padding:40px 24px 80px;
+  background:#fff;
+}
+a{color:var(--accent); text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.site-header{
+  display:flex; justify-content:space-between; align-items:baseline;
+  border-bottom:3px solid var(--ink); padding-bottom:12px; margin-bottom:28px;
+}
+.site-header .brand{font-size:20px; font-weight:700;}
+.site-header .tagline{font-size:13px; color:var(--sub);}
+
+h1{font-size:28px; margin-bottom:12px;}
+h2{font-size:21px; margin-top:44px; padding-top:8px; border-top:1px solid var(--line);}
+h2:first-of-type{border-top:none;}
+h3{font-size:17px; margin-top:28px; color:var(--ink);}
+p,li{color:var(--sub);}
+strong{color:var(--ink);}
+
+.post-list{list-style:none; padding:0; margin:0;}
+.post-list li{
+  padding:18px 0; border-bottom:1px solid var(--line);
+}
+.post-list a.title{font-size:18px; font-weight:600; color:var(--ink);}
+.post-list .meta{font-size:13px; color:var(--sub); margin-top:4px;}
+.post-list .excerpt{font-size:14px; color:var(--sub); margin-top:6px;}
+
+.tags{margin:10px 0 24px; font-size:13px; color:var(--accent);}
+
+blockquote{
+  margin:16px 0; padding:10px 16px; background:var(--bg-soft);
+  border-left:4px solid var(--accent); color:var(--sub); font-size:14px; border-radius:0 6px 6px 0;
+}
+.hotel-card{
+  border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:18px 0;
+  background:#fff;
+}
+.hotel-card h3{margin-top:0; font-size:18px;}
+.hotel-card img{
+  width:100%; max-width:320px; height:200px; object-fit:cover; border-radius:8px;
+  border:1px solid var(--line); margin:10px 0;
+}
+.badge{
+  display:inline-block; font-size:12px; padding:2px 8px; border-radius:12px;
+  background:var(--bg-soft); color:var(--sub); margin-left:6px;
+}
+.summary-list li{margin-bottom:8px;}
+hr{border:none; border-top:1px solid var(--line); margin:36px 0;}
+.note{font-size:13px; color:#8b949e;}
+.back-link{display:inline-block; margin-bottom:20px; font-size:14px;}
