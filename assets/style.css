@@ -5,7 +5,7 @@
 body{
   font-family:-apple-system,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
   color:var(--ink); line-height:1.65; max-width:880px; margin:0 auto; padding:40px 24px 80px;
-  background:#fff;
+  background:#fff; word-break:keep-all; overflow-wrap:break-word;
 }
 a{color:var(--accent); text-decoration:none;}
 a:hover{text-decoration:underline;}
@@ -14,7 +14,7 @@ a:hover{text-decoration:underline;}
   display:flex; justify-content:space-between; align-items:baseline;
   border-bottom:3px solid var(--accent); padding-bottom:12px; margin-bottom:28px;
 }
-.site-header .brand{font-size:20px; font-weight:700;}
+.site-header .brand{font-size:20px; font-weight:700; margin:0;}
 .site-header .tagline{font-size:13px; color:var(--sub);}
 
 h1{font-size:28px; margin-bottom:12px;}
@@ -23,6 +23,7 @@ h2:first-of-type{border-top:none;}
 h3{font-size:17px; margin-top:28px; color:var(--ink);}
 p,li{color:var(--sub);}
 strong{color:var(--ink);}
+img{max-width:100%; height:auto;}
 
 .post-list{list-style:none; padding:0; margin:0;}
 .post-list li{
@@ -53,5 +54,73 @@ blockquote{
 }
 .summary-list li{margin-bottom:8px;}
 hr{border:none; border-top:1px solid var(--line); margin:36px 0;}
-.note{font-size:13px; color:#7a93bf;}
+.note{font-size:13px; color:#55719f;}
 .back-link{display:inline-block; margin-bottom:20px; font-size:14px;}
+
+/* 대가성 고지 */
+.disclosure{
+  margin:20px 0 24px; padding:14px 18px; background:var(--bg-soft);
+  border-left:4px solid var(--accent); border-radius:0 8px 8px 0;
+  font-size:13px; line-height:1.6;
+}
+.disclosure p{margin:4px 0;}
+.disclosure strong{color:var(--ink);}
+
+/* 목차 */
+.toc{
+  border:1px solid var(--line); border-radius:10px; padding:16px 22px 18px;
+  margin:24px 0 8px; background:#fbfdff; font-size:14px;
+}
+.toc strong{display:block; margin-bottom:4px;}
+.toc ol{margin:6px 0 0; padding-left:20px;}
+.toc li{margin:3px 0;}
+
+/* 추천템 카드 */
+.item-card{
+  border:1px solid var(--line); border-radius:10px; padding:20px 22px; margin:20px 0;
+  background:#fff;
+}
+.item-card h3{margin:0 0 4px; font-size:18px; line-height:1.5;}
+.item-card .item-meta{margin:0 0 10px; font-size:13px; color:var(--sub);}
+.item-card .price{font-size:15px; font-weight:700; color:var(--ink);}
+.item-card .desc{margin:6px 0 16px; font-size:14.5px;}
+.item-card .badge{margin-left:4px;}
+
+.link-row{display:flex; flex-wrap:wrap; gap:8px;}
+.link-btn{
+  display:inline-block; padding:9px 16px; border-radius:8px; font-size:14px; font-weight:600;
+  border:1px solid var(--accent); color:var(--accent); background:#fff;
+}
+.link-btn:hover{background:var(--bg-soft); text-decoration:none;}
+.link-btn.primary{background:var(--accent); color:#fff;}
+.link-btn.primary:hover{background:var(--accent-dark);}
+.link-btn .store{font-weight:400; font-size:12px; opacity:.85; margin-left:6px;}
+
+/* 매장 안내 */
+.place-card{
+  border:1px solid var(--line); border-left:4px solid var(--accent);
+  border-radius:0 10px 10px 0; padding:18px 20px; margin:18px 0;
+  background:var(--bg-soft);
+}
+.place-card h3{margin:0 0 6px; font-size:17px;}
+.place-card .desc{margin:6px 0 10px; font-size:14.5px;}
+
+.footer-note{
+  margin-top:36px; padding-top:16px; border-top:1px solid var(--line);
+  font-size:12.5px; color:#55719f;
+}
+.footer-note p{margin:4px 0; font-size:12.5px;}
+
+/* 휴대폰 화면 보정 */
+@media (max-width:600px){
+  body{padding:24px 16px 60px;}
+  h1{font-size:24px;}
+  .site-header{flex-wrap:wrap; gap:2px 12px;}
+  .hotel-card{padding:16px;}
+  .hotel-card h3{font-size:17px;}
+  .toc{padding:14px 16px 16px;}
+  .item-card{padding:16px;}
+  .item-card h3{font-size:17px;}
+  .link-btn{display:block; width:100%; text-align:center;}
+  .place-card{padding:16px;}
+}
